@@ -29,14 +29,11 @@
     background-color: white;
     display: flex;
     flex-direction: column;
-    
     gap: 25px;
-
 }
 
 .cardSubtitle {
     color: rgb(31, 83, 29);
-   
 }
 
 p {
@@ -56,7 +53,6 @@ p {
 
 .cardButton:hover {
     background-color: rgb(120, 0, 0);
-
 }
 
 .subtext {
@@ -90,3 +86,4 @@ p {
     font-size: 26px;
     cursor: pointer;
 }
+
