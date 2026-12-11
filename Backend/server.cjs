@@ -54,15 +54,13 @@ app.get('/api/taskList/:id', async (req, res) => {
 })
 
 app.post('/api/taskList', async (req, res) => {
-    console.log(req.body);
-
     try {
-    const {title, category, deadline, priority, status} = req.body;
-
-    const newTask = new Task ({title, category, deadline, priority, status});
-    await newTask.save();
-
-    res.status(201).json({message: 'Task created successfully', task: newTask});
+        const {title, category, deadline, priority, status} = req.body;
+    
+        const newTask = new Task ({title, category, deadline, priority, status});
+        await newTask.save();
+    
+        res.status(201).json({message: 'Task created successfully', task: newTask});
     } catch (error){
         res.status(400).json({message: error.message})
     }
