@@ -31,6 +31,8 @@ export default function ToDoList() {
                 console.log(error);
             });
     };
+
+    
     const sortByDeadline = (taskA, taskB) => new Date(taskA.deadline) - new Date(taskB.deadline);
     const incompleteTasks = tasks.filter((task) => task.status !== 'complete').sort(sortByDeadline);
     const completeTasks = tasks.filter((task) => task.status === 'complete').sort(sortByDeadline);
@@ -47,7 +49,6 @@ export default function ToDoList() {
                 <div className={`filterButton ${filterButton ? 'filterButtonActive' : ''}`} onClick={() => setFilterButton(true)}>
                     <h2 className = "filterButtonText">Completed Tasks</h2>
                 </div>
-
             </div>
 
             <div className="choreList">
@@ -70,8 +71,6 @@ export default function ToDoList() {
                 )}
                 
             </div>
-
-            
         </div>
     );
 }
