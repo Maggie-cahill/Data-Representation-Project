@@ -8,7 +8,6 @@
     flex-direction: column;
     gap: 30px;
     box-shadow: 0px 0px 3px 2px rgb(93, 61, 9);
- 
 }
 
 
@@ -26,8 +25,6 @@
     border:none;    
     font-size: 25px;
     transition: background-color .2s ease-in-out;
-   
-
 }
 
 .viewButton {
@@ -39,8 +36,7 @@
 }
 
 .viewButton:hover {
-        background-color: rgb(3, 69, 41);
-
+    background-color: rgb(3, 69, 41);
 }
 
 p {
@@ -50,3 +46,4 @@ p {
 h1 {
     font-weight: 800;
 }
+
