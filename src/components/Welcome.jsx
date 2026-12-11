@@ -7,13 +7,12 @@ import { useNavigate } from 'react-router-dom';
 export default function Welcome() {
   const navigate = useNavigate();
 
-
   return (
  
     <div className = "contentContainer">
       <div>
         <h1>Welcome to Checklist!</h1>
-        <p>Organized your tasks and weekly responsibilities all in one place! Explore the possibilities today!</p>
+        <p>Organize your tasks and weekly responsibilities all in one place! Explore the possibilities today!</p>
       </div>
         
         <div className = "buttonsContainer">
