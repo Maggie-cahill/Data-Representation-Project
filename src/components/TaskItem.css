@@ -18,7 +18,6 @@
     flex-wrap:wrap;
     text-decoration: none;
     position: relative;
-    
 }
 
 .imageContainer {
@@ -42,7 +41,6 @@
     margin: 10px;
     margin-left: 20px;
     text-decoration: none;
-
 }
 
 .itemTitle {
@@ -53,11 +51,10 @@
     padding-bottom: 5px;
     padding-top: 5px;
     text-overflow: ellipsis;
-    
 }   
+
 h2 {
     text-decoration: none;
-
 }
 
 p {
