@@ -1,0 +1,52 @@
+
+.contentContainer {
+    margin: 30px;
+    height: 300px;
+    padding: 20px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    box-shadow: 0px 0px 3px 2px rgb(93, 61, 9);
+ 
+}
+
+
+.buttonsContainer {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.addButton {
+    background-color: rgb(44, 117, 181);
+    font-weight: 600;
+    border:none;    
+    font-size: 25px;
+    transition: background-color .2s ease-in-out;
+   
+
+}
+
+.viewButton {
+    background-color: rgb(9, 107, 66);
+    font-weight: 600;
+    border:none;
+    font-size: 25px;
+    transition: background-color .2s ease-in-out;
+}
+
+.viewButton:hover {
+        background-color: rgb(3, 69, 41);
+
+}
+
+p {
+    color: grey;
+}
+
+h1 {
+    font-weight: 800;
+}

@@ -1,0 +1,92 @@
+.taskItemDetails {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: center;
+    margin: 20px;
+    margin-bottom:100px;
+}
+
+.cardElement {
+    border-radius: 20px;
+    min-height: 300px;
+    width: 70%;
+    max-width: 600px;
+    overflow: hidden;
+    margin-top: 70px;
+}
+
+.imageElement {
+    width: 70px;
+    align-self: center;
+}
+
+.cardHeader {
+    background-color: white;
+}
+
+.cardBody {
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    
+    gap: 25px;
+
+}
+
+.cardSubtitle {
+    color: rgb(31, 83, 29);
+   
+}
+
+p {
+    font-weight: 500;
+}
+
+.cardFooter {
+    background-color: rgb(255, 221, 221);
+    padding: 15px;
+}
+
+.cardButton {
+    background-color: rgb(203, 32, 32);
+    border: white;
+    transition: background-color .15s ease-in-out;
+}
+
+.cardButton:hover {
+    background-color: rgb(120, 0, 0);
+
+}
+
+.subtext {
+    text-transform: capitalize;
+    color: rgb(95, 95, 95);
+}
+
+.subtextContainer {
+    border: 2px solid rgb(0, 85, 20);
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 30px;
+    width: 80%;
+    max-width: 300px;
+    min-width: 200px;
+    align-self: center;
+}
+
+.backIcon {
+    width: 40px;
+}
+
+.backButton {
+    position: absolute;
+    top: 110px;
+    left: 10px;
+}
+
+.backButton h3 {
+    font-weight: 700;
+    font-size: 26px;
+    cursor: pointer;
+}

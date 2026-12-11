@@ -1,0 +1,90 @@
+.task-item-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.taskItemsContainer {
+    width: 100%;
+}
+
+.taskItem {
+    width: 28rem;
+    min-width: 25rem;
+    border-radius: 20px;
+    box-shadow: 0px 0px 2px 2px rgb(209, 209, 209);
+    display: flex;
+    flex-direction: row;
+    flex-wrap:wrap;
+    text-decoration: none;
+    position: relative;
+    
+}
+
+.imageContainer {
+    width: 70px;
+    background-color: rgb(255, 208, 0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+
+.categoryIcon {
+    width: 50px;
+}
+
+.taskDetails {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    margin: 10px;
+    margin-left: 20px;
+    text-decoration: none;
+
+}
+
+.itemTitle {
+    text-decoration: none;
+    max-width: 250px;
+    white-space: nowrap;
+    overflow: hidden;
+    padding-bottom: 5px;
+    padding-top: 5px;
+    text-overflow: ellipsis;
+    
+}   
+h2 {
+    text-decoration: none;
+
+}
+
+p {
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    color: #000;
+}
+
+.trashIcon {
+    width: 50px;
+}
+
+.circle {
+    border: 4px solid rgb(0, 66, 13);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    box-shadow: 0px 0px 0px 3px rgb(142, 167, 147);
+    position: absolute;
+    right: 15px;
+    bottom: 25px;
+    z-index: 2;
+    transition: background-color .2 ease-in-out;
+}
+
+.circle:hover {
+    background-color: rgba(139, 230, 157, 0.247);
+}
+
