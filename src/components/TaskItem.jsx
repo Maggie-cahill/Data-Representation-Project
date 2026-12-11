@@ -6,7 +6,6 @@ import workIcon from "../assets/images/briefcase-solid-full.png";
 import defaultIcon from "../assets/images/graduation-cap-solid-full.png";
 
 import { Link } from "react-router-dom";
-
 import './TaskItem.css';
 
 const categoryIcons = {
@@ -29,26 +28,17 @@ export default function TaskItem(props) {
             <div className="taskItemsContainer">
                 <div className="taskItem">
                     <div className="imageContainer">
-                        <img
-                            className="categoryIcon"
-                            src={categoryIcons[(props.task.category || '').toLowerCase()] || defaultIcon}
-                        />
+                        <img className="categoryIcon" src={categoryIcons[(props.task.category || '').toLowerCase()] || defaultIcon}/>
                     </div>
 
                     <div className="taskDetails">
                         <h2 className="itemTitle">{props.task.title}</h2>
-                        <p>{new Date(props.task.deadline).toLocaleDateString('en-IE', {
-                            day: 'numeric',
-                            month: 'long',
-                            year: 'numeric'
-                        })}</p>
+                        <p>{new Date(props.task.deadline).toLocaleDateString('en-IE', {day: 'numeric', month: 'long', year: 'numeric'})}</p>
                     </div>
                 
-                {props.task.status == "incomplete" && (
-                    <div className="circle" onClick={handleCircleClick}></div>
-                )
-                }
-
+                    {props.task.status == "incomplete" && (
+                        <div className="circle" onClick={handleCircleClick}></div>
+                    )}
                 </div>
             </div>
         </Link>
